@@ -1,0 +1,3 @@
+- The Aims class must be updated to handle any exceptions generated when the play() methods are called. What happens when you don’t update for them to catch?
+    + Vì PlayerException là một Checked Exception (kế thừa trực tiếp từ lớp Exception), nếu không bọc lệnh gọi hàm play() trong khối try-catch hoặc thêm từ khóa throws lên chữ ký hàm, trình biên dịch Java sẽ báo lỗi (Compilation Error: unreported exception) và chương trình hoàn toàn không thể biên dịch/chạy được.
+    + Trong trường hợp ngoại lệ đó là Unchecked Exception, chương trình sẽ biên dịch được nhưng sẽ bị sập (crash) đột ngột ngay lúc Runtime nếu có lỗi xảy ra.
